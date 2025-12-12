@@ -1,0 +1,69 @@
+# ----------------------------------------
+# Node & Dependencies
+# ----------------------------------------
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# ----------------------------------------
+# Environment variables (VERY IMPORTANT)
+# ----------------------------------------
+.env
+.env.local
+.env.development
+.env.production
+.env.test
+
+# Supabase configs
+supabase/.env
+supabase/config.toml
+
+# ----------------------------------------
+# Build Output
+# ----------------------------------------
+dist/
+build/
+out/
+tmp/
+temp/
+
+# ----------------------------------------
+# Logs
+# ----------------------------------------
+logs/
+*.log
+*.log.*
+debug.log
+
+# ----------------------------------------
+# OS / Editor
+# ----------------------------------------
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# ----------------------------------------
+# Hardhat / Solidity (Nếu có)
+# ----------------------------------------
+.cache/
+artifacts/
+typechain/
+typechain-types/
+coverage/
+coverage.json
+
+# ----------------------------------------
+# Misc
+# ----------------------------------------
+*.pem
+*.key
+*.crt
+
+# Typescript
+*.tsbuildinfo

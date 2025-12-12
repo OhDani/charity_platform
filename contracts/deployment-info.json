@@ -1,0 +1,11 @@
+{
+  "network": "Polygon Amoy Testnet",
+  "chainId": 80002,
+  "contractName": "CharityCampaign",
+  "contractAddress": "0xe7f1725E7734CE288F8367e1Bb143E90bb3F0512",
+  "deployer": "0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266",
+  "deployerBalance": "9999.997955077955078125",
+  "transactionHash": "0x519aa6eab376070aa159518d5cd21884dcecd88c06b0c4b6e1a47f663ba6e632",
+  "blockExplorer": "https://amoy.polygonscan.com/address/0xe7f1725E7734CE288F8367e1Bb143E90bb3F0512",
+  "deployedAt": "2025-12-12T04:52:29.128Z"
+}
